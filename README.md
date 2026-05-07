@@ -1,3 +1,4 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/zHqjFsRx)
 # Diagnóstico de retomada - Teoria da Computação
 
 Esta atividade serve para mapear o que você já domina sobre linguagens formais, autômatos, gramáticas e computabilidade.
@@ -8,18 +9,18 @@ Responda individualmente. Use suas palavras. Se usar IA depois da primeira tenta
 
 Marque cada tópico como: lembro bem, lembro parcialmente, não lembro, nunca vi ou não tenho certeza.
 
-- alfabeto:
-- cadeia:
-- linguagem:
-- gramática:
-- autômato finito:
-- linguagem regular:
-- linguagem livre de contexto:
-- linguagem sensível ao contexto:
-- linguagem irrestrita:
-- hierarquia de Chomsky:
-- computabilidade:
-- máquina de Turing:
+- alfabeto: lembro
+- cadeia: lembro
+- linguagem: lembro
+- gramática: lembro
+- autômato finito: lembro
+- linguagem regular: lembro
+- linguagem livre de contexto: lembro
+- linguagem sensível ao contexto: não tenho certeza
+- linguagem irrestrita: não tenho certeza
+- hierarquia de Chomsky: não tenho certeza
+- computabilidade: não tenho certeza
+- máquina de Turing: lembro
 
 ## 2. Definições com exemplo
 
